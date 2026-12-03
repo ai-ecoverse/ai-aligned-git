@@ -346,9 +346,15 @@ The choice is yours. But choose quickly. The AIs are already choosing for you.
 
 Part of the **[AI Ecoverse](https://github.com/ai-ecoverse/.github)** - a comprehensive ecosystem of tools for AI-assisted development:
 
+- **[ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh)** - GitHub CLI wrapper: agent actions show up as as-a-bot[bot] on your behalf
+- **[ai-aligned-zsh](https://github.com/ai-ecoverse/ai-aligned-zsh)** - a zsh that parses bash the way agents expect
+- **[ai-aligned-pkill](https://github.com/ai-ecoverse/ai-aligned-pkill)** - GNU-semantics pkill and pgrep for agents on macOS
+- **[ai-aligned-xcode](https://github.com/ai-ecoverse/ai-aligned-xcode)** - Xcode toolchain shim: one simulator per agent, budgeted builds
+- **[ai-aligned-chrome](https://github.com/ai-ecoverse/ai-aligned-chrome)** - keeps test browsers out of the macOS login keychain
+- **[ai-aligned-bq](https://github.com/ai-ecoverse/ai-aligned-bq)** - BigQuery cost guardrails: mandatory dry run, per-query cap, daily budget
+- **[ai-aligned-wrangler](https://github.com/ai-ecoverse/ai-aligned-wrangler)** - steers agents from wrangler to the cf CLI
 - **[yolo](https://github.com/ai-ecoverse/yolo)** - AI CLI launcher with worktree isolation
 - **[am-i-ai](https://github.com/ai-ecoverse/am-i-ai)** - Shared AI detection library (powers this tool)
-- **[ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh)** - GitHub CLI wrapper for proper AI attribution
 - **[vibe-coded-badge-action](https://github.com/ai-ecoverse/vibe-coded-badge-action)** - Badge showing AI-generated code percentage
 - **[gh-workflow-peek](https://github.com/ai-ecoverse/gh-workflow-peek)** - Smarter GitHub Actions log filtering
 - **[upskill](https://github.com/ai-ecoverse/gh-upskill)** - Install Claude/Agent skills from other repositories
